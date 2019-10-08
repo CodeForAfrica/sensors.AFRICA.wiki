@@ -61,7 +61,7 @@ PMS1003 - PMS 7003: value_types: P1 (PM10), P2 (PM2.5); X-Pin: 1
 
 The address of the API endpoint to deliver the data is http://api.airquality.codeforafrica.org/v1/push-sensor-data/ 
   
-
+### Accessing API Data
 
 Interactive documentation:
 - [Staging](https://staging.api.sensors.africa/docs)  
@@ -72,7 +72,6 @@ Interactive documentation:
 Staging: https://staging.api.sensors.africa  
 Production: https://api.sensors.africa  
 
-### Accessing Data:  
 
 NOTE: [WIP] Is not in production but may be working in staging.
 
