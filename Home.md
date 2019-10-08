@@ -12,7 +12,7 @@ Welcome to the sensors.AFRICA wiki!
     sensors.AFRICA is a citizen science-focused project by <a href="http://codeforafrica.org/"><strong>Code for Africa </strong></a>
     that seeks to address data gaps by providing low cost sensors, which people can use to measure and monitor the quality of the air and water in their communities.
     <br>
-    <a href="https://github.com/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki"><strong>Explore sensors.AFRICA docs »</strong></a>
+    <a href="https://github.com/CodeForAfrica/sensors.AFRICA/wiki"><strong>Explore sensors.AFRICA docs »</strong></a>
     <br>
     <br>
     <a href="https://sensors.africa/">Stay up to date</a>
