@@ -17,7 +17,7 @@ Welcome to the sensors.AFRICA wiki!
     <br>
     <a href="https://sensors.africa/">Stay up to date</a>
     ·
-    <a href="http://map.aq.sensors.africa">Air Quality Map</a>
+    <a href="http://v2.map.aq.sensors.africa">Air Quality Map</a>
     ·
     <a href="https://archive.sensors.africa">Air Quality Raw Data</a>
   </p>
