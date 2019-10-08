@@ -1,7 +1,7 @@
 > Next page: [Pinouts NodeMCU v2, v3](Pinouts-NodeMCU)
 
 ### API Air Data.info (aka dusti.api)
-The API accepts the sensor data and serves as the basis for the graphical display on [map.aq.sensors.africa](https://map.aq.sensors.africa). In addition, the data of the "public" sensors are exported once a day (around 8:00 am) as CSV and made available at [archive.sensors.africa](https://archive.sensors.africa/).
+The API accepts the sensor data and serves as the basis for the graphical display on [map.aq.sensors.africa](https://v2.map.aq.sensors.africa). In addition, the data of the "public" sensors are exported once a day (around 8:00 am) as CSV and made available at [archive.sensors.africa](https://archive.sensors.africa/).
 
 ### API Madavi.de
 The API also accepts the sensor data and stores it in a CSV file (one file per sensor per day). Furthermore, the data is stored in a RoundRobin database and graphically processed via RRDTools. The file archive can be found at https://www.madavi.de/sensor/csvfiles.php, the graphical representation at https://www.madavi.de/sensor/graph.php.
@@ -10,11 +10,11 @@ The API also accepts the sensor data and stores it in a CSV file (one file per s
 Opensensemap is a free platform for open sensor data. Website and API are open source.
 In addition to numerous projects that provide data to this platform, the fine dust sensor can also be used
 Transfer data to it. Users can display their values ​​there and have them processed as a graph.
-A "box" generated there has its own ID, which must be entered on the configuration page of the particulate matter sensor.
+A "box" generated there has its own ID, which must be entered in the configuration page of the particulate matter sensor.
 Then the API point in the configuration is to be activated.
 
 ### Send to your own API
-The data can be stored on a local web server such as a Raspberry Pi in the local network. The menu item "Send to own API" on the configuration page of the particulate matter sensor must be activated accordingly and the destination address with server, path, port and optional user and password must be entered. A simple PHP script is available for saving and later evaluating the data:
+The data can be stored on a local web server such as a Raspberry Pi in the local network. The menu item "Send to own API" on the configuration page of the particulate matter sensor must be activated accordingly and the destination address with the server, path, port, and optional user and password must be entered. A simple PHP script is available for saving and later evaluating the data:
 
 https://github.com/opendata-stuttgart/madavi-api/blob/master/data_simple.php
 
@@ -28,12 +28,12 @@ https://github.com/joba-1/airrohr2domoticz
 
 ### InfluxDB
 InfluxDB is a special database for time-based measurements or events. If there is a separate InfluxDB server, the sensor data can also be sent directly to it.
-The presettings must be adjusted accordingly for your own application. (Server, port, path, user) In this case, the server only the address without additions such as HTTP or HTTPS must be entered, the latter is anyway not supported. <br>
+The pre-settings must be adjusted accordingly for your own application. (Server, port, path, user) In this case, the server only the address without additions such as HTTP or HTTPS must be entered, the latter is anyway not supported. <br>
 More information about InfluxDB <br>
 https://www.influxdata.com/
   
 ## more detailed description 
-### API http://api.airquality.codeforafrica.org/  
+### API https://api.sensors.africa/docs/
 For the NodeMCU, the chipID is used as the ID. For other systems, X-Sensor is composed of a name for the system (e.g., raspi for Raspberry) and a unique ID (Raspberry: Serial in / proc / cpuinfo).
   
 Example POST for SDS011:  
