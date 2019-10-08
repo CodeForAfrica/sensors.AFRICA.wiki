@@ -27,7 +27,7 @@ Welcome to the sensors.AFRICA wiki!
 
 
 # Status
-All live sensors can be found in our map dashboard [map.aq.sensors.africa](http://map.aq.sensors.africa/)
+All live sensors can be found in our map dashboard [v2.map.aq.sensors.africa](http://v2.map.aq.sensors.africa/)
 
 # Components
 See [Assembly of parts](Assembly-of-parts). 
