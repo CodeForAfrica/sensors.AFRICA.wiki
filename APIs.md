@@ -102,7 +102,7 @@ Other sensors:
 * *BME280*: value_types: `temperature`, `humidity`, `pressure; X-pin: 11 ` 
 * *PMS1003 - PMS 7003*: value_types: `P1 (PM10)`, `P2 (PM2.5); X-Pin: 1  `
 
-The address of the API endpoint to deliver the data is http://api.sensors.africa /v1/push-sensor-data/ 
+The address of the API endpoint to deliver the data is `http://api.sensors.africa/v1/push-sensor-data/`
   
 ### Accessing API Data
 
