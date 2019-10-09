@@ -1,7 +1,7 @@
 # Table of contents
 
 * [sensors.AFRICA Introduction](Home)
-* [Sources of supply items](Components-supply)
+* [Components supply](Components-supply)
 * [Installing firmware](Installing-firmware)
 * [Known Errors](Errors)
 * [Component assembly(Circuit)](Assembly-of-Components-(circuit))
