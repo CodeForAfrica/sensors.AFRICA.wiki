@@ -67,6 +67,7 @@ X-sensor: esp8266-12345678
 
 ```
 
+
 Example POST for DHT22: 
  
 **Header** 
