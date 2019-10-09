@@ -67,7 +67,7 @@ Here we show how to compile the firmware yourself and upload it to the NodeMCU.
 
 [source code]: https://github.com/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/tree/develop/airrohr-firmware
 [repository]: https://github.com/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software
-[repository as archive]: https://github.com/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/releases
+[repository as archive]: https://github.com/CodeForAfrica/sensors.AFRICA-AQ-sensors-software/archive/develop.zip
 
 ## VARIANT 2 Command line
 In this variant we will use the command line tool _esptool_, which came with the Arduino IDE installation. 
