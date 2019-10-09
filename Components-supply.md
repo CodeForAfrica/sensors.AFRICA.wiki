@@ -1,22 +1,5 @@
 > Previous page: [Home](Home) - Next page: [Installing firmware](Installing-firmware)
 
-# For Dar es Salaam local stores
-Finding the hardwares components and tools to use is the tricky business, That's we have this shared google maps link of the stores you can go to to find the components you need. But mostly the tools you will need. [Hardware Stores](https://goo.gl/maps/PSVvXTZa1422).
-## Weather protection | Dar AQ sensor kit
-* **Water proof box (240x190x90)** For housing the electronic components (Sensors, Battery, Controll Units). Source: [Tronic]()
-* **Solar panel (10W)** 18V 10W Solar Panel | Source: 
-* **Solar battery (12v 7Ah)** Deep-cycle solar battery 12V 7.0AH
-* **Controller Units** Solar Charge Controller. Model CK10U, Rated Voltage: 12V, Rated Current:5A, Max.PV Voltage: 50V
-* **Connectors PG-21,PG-11, PG-9** Water proof box connector. PG-21, 1 per Box, PG-11, 1 per Box, PG-9, 2 per Box
-* **Wrapping Band (YS-08)** For cable management
-* **Lace Fabric Material (wig net)** For ventilation and bug proof, It's like a mosquito net, size: 1M
-* **Heat shrink sleeves** Another wires management item
-* **Cable Ties** For holding up the battery inside the water proof box 
-<details> 
-  <summary>See in detail the Dar AQ Kit components </summary>
-   Pictures goes here -> Work in progress
-</details>
-
 # Weather protection
 * **Bends**: It might be difficult to find the _[Marley Silent HT Rohr-Bogen (DN 75 87°)](https://www.google.com/search?q=Marley+Silent+HT+Rohr-Bogen+(DN+75+87%C2%B0)&tbm=isch)_ in your country. Try to find two affordable bends with similar specs. With the SDS011 being the widest component to be fitted, it might be useful to visit your hardware store with the [assembled parts](EN-Assembly-of-parts), because the diameters often do not take the narrow (inside) end into account. 
 * **PVC tubing**: 6mm tubing should be found easily in your hardware store. Often in pump supplies. It is _not_ recommended to use _clear_ tubing because its transparency will accelerate the build-up of a bio-film over time. But clear tubing is often the only colour available, which is why it is included in many builds. 
