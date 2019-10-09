@@ -38,18 +38,19 @@ For the NodeMCU, the chipID is used as the ID. For other systems, X-Sensor is co
   
 Example POST for SDS011:  
 
-```javascript
+**Header**
 
-**Header**  
+```javascript
 Content-Type: application / json  
 X-Pin: 1  
 X-sensor: esp8266-12345678  
 
 ```
 
-```javascript
 
- **Data**  
+**Data** 
+
+```javascript 
   {
     "software_version": "your_version",
     "sensordatavalues": [
@@ -68,17 +69,17 @@ X-sensor: esp8266-12345678
 
 Example POST for DHT22: 
  
-```javascript
+**Header** 
 
-**Header**  
+```javascript
 Content-Type: application / json    
 X-Pin: 7  
 X-sensor: esp8266-12345678  
 ```
 
-```javascript
+**Data** 
 
-**Data**  
+```javascript 
   { 
     "software_version": "your_version", 
     "sensordatavalues": [
