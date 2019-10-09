@@ -19,7 +19,7 @@ Welcome to the sensors.AFRICA wiki!
     ·
     <a href="http://v2.map.aq.sensors.africa">Air Quality Map</a>
     ·
-    <a href="https://archive.sensors.africa">Air Quality Raw Data</a>
+    <a href="https://openafrica.net/organization/sensors-africa">Air Quality Raw Data</a>
   </p>
 </p>
 
