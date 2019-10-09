@@ -126,9 +126,9 @@ We have some 'API' endpoints to access the sensor data. The data is saved once a
 
 `http://api.sensors.africa/v1/now/ `- all measurements of the last 5 minutes for all publicly accessible sensors  
 
-**[WIP]**`http://api.sensors.africa/v1/data/ `- all measurements for all publicly accessible sensors in our database  
+**[WIP]** `http://api.sensors.africa/v1/data/ `- all measurements for all publicly accessible sensors in our database  
   
-`http://api.sensors.africa/v1/sensor/{apiID}/` - all measurements of the last 5 minutes for one sensor  
+**[WIP]** `http://api.sensors.africa/v1/sensor/{apiID}/` - all measurements of the last 5 minutes for one sensor  
 
 `http://api.sensors.africa/v2/cities` - get all supported cities  
 
