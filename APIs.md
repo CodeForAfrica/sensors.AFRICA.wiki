@@ -140,10 +140,10 @@ We have some 'API' endpoints to access the sensor data. The data is saved once a
 * *value_type* = `{sensor value type}`:comma separated list of value types `P1`, `P2`, `temperature`, `humidity`. [Example](http://api.sensors.africa/v2/data/air/?city=nairobi&value_type=temperature) 
 
 **[WIP]** `http://api.sensors.africa/v1/filter/{query}` - 5 minutes filtered by query:  
-* *type* = `{sensor type}`: comma separated list of sensor types, i.e. '`SDS011`, `BME280`'
+* *type* = `{sensor type}`: comma separated list of sensor types, i.e. `SDS011`, `BME280`
 * *area* = `{lat, lon, distance}`: all sensors within a max. radius
 * *box* = `{lat1, lon1, lat2, lon2}`: all sensors in a 'box' with the given coordinates
-* *country* = `{country code}`: i.e. '`KE`, `TZ`, `NG`, `ZA`, ...'  
+* *country* = `{country code}`: i.e. `KE`, `TZ`, `NG`, `ZA`, `...`
 
 **[WIP]** `http://api.sensors.africa/static/v2/data.json` - average of all measurements per sensor of the last 5 minutes for all sensors  
 
