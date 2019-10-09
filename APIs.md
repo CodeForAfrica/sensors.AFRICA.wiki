@@ -1,7 +1,7 @@
 > Next page: [Pinouts NodeMCU v2, v3](Pinouts-NodeMCU)
 
 ### API Air Data.info (aka dusti.api)
-The API accepts the sensor data and serves as the basis for the graphical display on [map.aq.sensors.africa](https://v2.map.aq.sensors.africa). In addition, the data of the "public" sensors are exported once a day (around 8:00 am) as CSV and made available at [archive.sensors.africa](https://archive.sensors.africa/).
+The API accepts the sensor data and serves as the basis for the graphical display on [v2.map.aq.sensors.africa](https://v2.map.aq.sensors.africa). In addition, the data of the "public" sensors are exported once a day (around 8:00 am) as CSV and made available at [archive.sensors.africa](https://openafrica.net/organization/sensors-africa).
 
 ### API Madavi.de
 The API also accepts the sensor data and stores it in a CSV file (one file per sensor per day). Furthermore, the data is stored in a RoundRobin database and graphically processed via RRDTools. The file archive can be found at https://www.madavi.de/sensor/csvfiles.php, the graphical representation at https://www.madavi.de/sensor/graph.php.
@@ -101,7 +101,7 @@ Other sensors:
 * *BME280*: value_types: `temperature`, `humidity`, `pressure; X-pin: 11 ` 
 * *PMS1003 - PMS 7003*: value_types: `P1 (PM10)`, `P2 (PM2.5); X-Pin: 1  `
 
-The address of the API endpoint to deliver the data is http://api.airquality.codeforafrica.org/v1/push-sensor-data/ 
+The address of the API endpoint to deliver the data is http://api.sensors.africa /v1/push-sensor-data/ 
   
 ### Accessing API Data
 
@@ -111,8 +111,8 @@ Interactive documentation:
 
 ### Endpoints
 
-Staging: https://staging.api.sensors.africa  
-Production: https://api.sensors.africa  
+``Staging: https://staging.api.sensors.africa  ```
+```Production: https://api.sensors.africa  ```
 
 
 ```
