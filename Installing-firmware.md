@@ -79,9 +79,19 @@ In this variant we will use the command line tool _esptool_, which came with the
       * Change the port after`-cp` to yours 
       * Use quotation marks as documented
     * Linux/MacOS: `$PATH-TO-ESPTOOL -vv -cd nodemcu -cb 57600 -ca 0x00000 -cp $USBPORT -cf $BINARY` 
-      * `$PATH-TO-ESPTOOL` mit look something like `~/Library/Arduino15/packages/esp8266/tools/esptool/0.4.13/esptool` or `~/.arduino15/packages/esp8266/tools/esptool/0.4.13/esptool` 
+      * `$PATH-TO-ESPTOOL` might look something like `~/Library/Arduino15/packages/esp8266/tools/esptool/0.4.13/esptool` or `~/.arduino15/packages/esp8266/tools/esptool/0.4.13/esptool` 
       * `$USBPORT` might look like something like this `/dev/cu.wchusbserial1410` or `/dev/ttyUSB0` 
-      * `$BINARY` is the path to the binary, eg. `latest_en.bin` or `sensors-software/airrohr-firmware/airrohr-firmware.ino.nodemcu.bin`  
+      * `$BINARY` is the path to the binary, eg. `latest_en.bin` or `sensors-software/airrohr-firmware/airrohr-firmware.ino.nodemcu.bin`
+
+Description of parameters:
+```
+-vv           show additional information while flashing (useful for troubleshooting)  
+-cd nodemcu   which reset method should be used
+-cb 57600     baud rate for flashing
+-ca 0x00000   start address in flash memory
+-cp <pfad>    path to the port the NodeMCU is connected to
+-cf <pfad>    path to downloaded firmware file
+```  
 
 # Deleting the configuration
 
@@ -96,4 +106,4 @@ Download [this image file](https://github.com/CodeForAfricaLabs/sensors.AFRICA-A
 * change path to just downloaded file. See above mentioned [script](https://github.com/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/tree/develop/utils/flash).
 
 # Testing sensor activity
-In Arduino IDE activate <kbd>Tools</kbd> → <kbd>Serial Montior</kbd> to review debug information via USB. The output can be read at a baud rate of 9600. Errors such as WLAN login failures or unsuccessful upload of data can be monitored here. 
+In Arduino IDE, activate <kbd>Tools</kbd> → <kbd>Serial Montior</kbd> to review debug information via USB. The output can be read at a baud rate of 9600. Errors such as WLAN login failures or unsuccessful upload of data can be monitored here. 
