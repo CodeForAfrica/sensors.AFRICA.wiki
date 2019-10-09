@@ -111,8 +111,8 @@ Interactive documentation:
 
 ### Endpoints
 
-``Staging: https://staging.api.sensors.africa  ```
-```Production: https://api.sensors.africa  ```
+* Staging: https://staging.api.sensors.africa 
+* Production: https://api.sensors.africa
 
 
 ```
