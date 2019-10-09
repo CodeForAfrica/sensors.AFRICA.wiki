@@ -116,7 +116,7 @@ Production: https://api.sensors.africa
 
 
 ```
-  NOTE: **[WIP]8* Is not in production but may be working in staging.
+  NOTE: **[WIP]** Is not in production but may be working in staging.
 
 ```
 
