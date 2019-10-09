@@ -96,9 +96,9 @@ X-sensor: esp8266-12345678
 ```
 
 Other sensors:  
-BMP180: value_types: temperature, pressure; X-Pin: 3  
-BME280: value_types: temperature, humidity, pressure; X-pin: 11  
-PMS1003 - PMS 7003: value_types: P1 (PM10), P2 (PM2.5); X-Pin: 1  
+* *BMP180*: value_types: `temperature`, `pressure; X-Pin: 3 ` 
+* *BME280*: value_types: `temperature`, `humidity`, `pressure; X-pin: 11 ` 
+* *PMS1003 - PMS 7003*: value_types: `P1 (PM10)`, `P2 (PM2.5); X-Pin: 1  `
 
 The address of the API endpoint to deliver the data is http://api.airquality.codeforafrica.org/v1/push-sensor-data/ 
   
@@ -114,7 +114,10 @@ Staging: https://staging.api.sensors.africa
 Production: https://api.sensors.africa  
 
 
-NOTE: [WIP] Is not in production but may be working in staging.
+```
+  NOTE: *[WIP]* Is not in production but may be working in staging.
+
+```
 
 We have some 'API' endpoints to access the sensor data. The data is saved once a minute due to performance reasons:  
 
