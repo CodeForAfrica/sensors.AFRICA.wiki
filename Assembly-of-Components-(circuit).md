@@ -34,27 +34,6 @@ The pins are listed from _left_ to _right_. The grid is front-facing.
 |4|GND|
 
 ## Other sensors and hardware
-## Connection of the LM2596 DC step down voltage regulator
-(Only if your power source provides ~ 2A and V > 4.4)
-
-|LM2596 pin|NodeMCU pin|
-|---|---|
-|LM2596 IN+|Vin (NodeMCU v1, v2) /VU (NodeMCU v3) |
-|LM2596 IN-|Pin GND |
-
-## Connections Sim800l breakout module
-The pins are listed from _left_ to _right_. The grid is front-facing. 
-
-|Sim800l pin|NodeMCU pin|
-|---|---|
-|GND|OUT- LM2596|
-|TXD|Pin D5 (GPIO14) |
-|RXD|Pin D6 (GPIO12)|
-|RST|Pin D8 (GPIO18)|
-|Vcc|OUT+ LM2596|
-|NET|unused|
-
-Please ensure that you power the Sim800l module with an LM2596 DC Step Down Voltage Regulator to avoid damage to the module. In production also ensure your power source can provide at least 2A of current to the GSM module.
 
 ### Connections PPD42NS
 The pins are listed from _right_ to _left_.
@@ -77,3 +56,24 @@ The firmware can read IC2 hardware that is connected as follows. It has to suppo
 |SDA|D3|
 |SCL|D4|
 
+### Connections LM2596 DC-DC step-down (buck) voltage regulator
+(Only if your power source provides ~ 2A and V > 4.4)
+
+|LM2596 pin|NodeMCU pin|
+|---|---|
+|LM2596 IN+|Vin (NodeMCU v1, v2) /VU (NodeMCU v3) |
+|LM2596 IN-|Pin GND |
+
+### Connections Sim800l breakout module
+The pins are listed from _left_ to _right_. The grid is front-facing. 
+
+|Sim800l pin|NodeMCU pin|
+|---|---|
+|GND|OUT- LM2596|
+|TXD|Pin D5 (GPIO14) |
+|RXD|Pin D6 (GPIO12)|
+|RST|Pin D8 (GPIO18)|
+|Vcc|OUT+ LM2596|
+|NET|unused|
+
+Please ensure that you power the Sim800l module with an LM2596 DC Step Down Voltage Regulator to avoid damage to the module. Always ensure your power source can provide at least 2A of current to the GSM module.
