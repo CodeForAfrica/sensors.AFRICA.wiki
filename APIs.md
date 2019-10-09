@@ -37,10 +37,14 @@ https://www.influxdata.com/
 For the NodeMCU, the chipID is used as the ID. For other systems, X-Sensor is composed of a name for the system (e.g., raspi for Raspberry) and a unique ID (Raspberry: Serial in / proc / cpuinfo).
   
 Example POST for SDS011:  
+
+```
 **Header**  
 Content-Type: application / json  
 X-Pin: 1  
 X-sensor: esp8266-12345678  
+
+```
 
 **Data**  
 {"software_version": "your_version", "sensordatavalues": [{"value_type": "P1", "value": "66.04"}, {"value_type": "P2", "value": "53.32"}] }  
