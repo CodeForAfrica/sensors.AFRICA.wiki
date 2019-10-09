@@ -22,7 +22,7 @@ An exception is the display LCD1602 as I2C version with required 5V.
 BME280: temperature, rel. Humidity and air pressure <br>
 BMP180, BMP280: temperature and air pressure
 
-** Soldering necessary! ** <br>
+**Soldering necessary!** <br>
 These sensors are typically supplied mounted on a small board. There is a pin header.
 To connect connecting cables, the 4 cables must be soldered directly to the board. If the Dumont cable is to be used as with the connection of sensor DHT22 or SDS011, the pin strip can be soldered to the board.
 (Picture follows)
