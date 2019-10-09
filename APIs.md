@@ -32,9 +32,7 @@ The pre-settings must be adjusted accordingly for your own application. (Server,
 More information about InfluxDB <br>
 https://www.influxdata.com/
   
-## More detailed description 
-
-***
+# More detailed description 
 
 ### API:  https://api.sensors.africa/docs/
 For the NodeMCU, the chipID is used as the ID. For other systems, X-Sensor is composed of a name for the system (e.g., raspi for Raspberry) and a unique ID (Raspberry: Serial in / proc / cpuinfo).
