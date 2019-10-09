@@ -11,16 +11,16 @@
 [PC/Notebook(MacOS)](#on-pc-notebook-macos) | 
 [Cell Phone(Android)](#with-the-mobile-android)
 
-If the particulate matter sensor can not connect to the preconfigured WLAN, the sensor itself becomes a hotspot. The name of this hotspot is "particulate matter sensor _chipid_". The chip ID should be noted down on this occasion, as it is needed for the entry in the sensor database. Any Wi-Fi enabled device(tablet, phone, ...) can connect to this hotspot.
+If the particulate matter sensor can not connect to the preconfigured WLAN, the sensor itself becomes a hotspot. The name of this hotspot is "Feinstaubsensor-_chipid_". The chip ID should be noted down on this occasion, as it is needed for entry into the sensor database. Any Wi-Fi enabled device(tablet, phone, ...) can connect to this hotspot.
 
 #### On PC / Notebook(Windows)
-For the configuration, the sensor should be located near the router so that the WLAN is detected securely. After the configuration, the sensor should then remain active for about half an hour at this location in order to be able to supply itself with possibly existing updates.
+For configuration, the sensor should be located near the router so that the WLAN is detected effectively. After configuration, the sensor should then remain active for about half an hour at this location in order to be able to supply itself with possibly existing updates.
   
 Please follow these steps on PCs / notebooks with Windows for configuration:
 * Open browser(this sometimes blocks if no internet connection works)
 * then restart the sensor by briefly removing and reinserting the power supply
 * wait about 1 minute(sometimes the sensor takes a little longer to start)
-* Connect the PC / notebook to the "Fine dust `sensor-XXXXXX`" hotspot, wait a short time until the connection is established
+* Connect the PC / notebook to the "Feinstaubsensor-XXXXXX" hotspot, wait a short time until the connection is established
 * Then open in the browser `http://192.168.4.1/` and configure the sensor, save configuration
 * After approx. 4-5 minutes the webserver of the sensor switches off, until then the configuration should be done
 
@@ -29,7 +29,7 @@ As with Windows, the sensor should be near the router for secure detection of th
 Perform the following steps:
 * Restart the sensor by briefly removing and reinserting the power supply
 * wait about 1 minute(sometimes the sensor takes a little longer to start)
-* Connect the PC / notebook to the "Fine dust `sensor-XXXXXX`" hotspot, wait a short time until the connection is established
+* Connect the PC / notebook to the "Feinstaubsensor-XXXXXX" hotspot, wait a short time until the connection is established
 * After the connection is established, a window should open automatically with the configuration page of the sensor. There configure the sensor and save the configuration.
 * After approx. 4-5 minutes the web-server of the sensor switches off, until then the configuration should be done
   
@@ -52,19 +52,17 @@ After clicking on "Config WiFi" it may take a moment(searching for available net
 
 There, the access data for the WLAN can be entered. The remaining fields configure the built-in sensors and should not have to be filled out. Empty fields keep the preconfigured default values. After saving the configuration, the sensor then connects to the registered WLAN.
 ### Meaningful presets are(with SDS011 "the new" and DHT sensor):
-```
-    1 "Send to luftdaten.info(0/1)?"
-    1 "Send to madavi.de(0/1)?"
-    0 "Serial as CSV(0/1)?" <br>
-    1 "DHT sensor(0/1)?" <br>
-    0 "PPD42NS sensor(0/1)?" <br>
-    1 "SDS sensor(0/1)?"
-    0 "BMP sensor(0/1)?" <br>
-    1 "Auto-Update(0/1)?" <br>
-    0 "Display(0/1)?"
-    3 "Debug output(0-5)?" <br>
-    0 "Send to own API(0/1)?" <br>
-```
+1 "Send to luftdaten.info(0/1)?"
+1 "Send to madavi.de(0/1)?"<br>
+0 "Serial as CSV(0/1)?"<br>
+1 "DHT sensor(0/1)?"<br>
+0 "PPD42NS sensor(0/1)?"<br>
+1 "SDS sensor(0/1)?"<br>
+0 "BMP sensor(0/1)?"<br>
+1 "Auto-Update(0/1)?"<br>
+0 "Display(0/1)?"<br>
+3 "Debug output(0-5)?"<br>
+0 "Send to own API(0/1)?"<br>
 
 ### In software source code
 
