@@ -50,15 +50,17 @@ X-sensor: esp8266-12345678
  **Data**  
   {
     "software_version": "your_version",
-    "sensordatavalues": [{
+    "sensordatavalues": [
+      {
        "value_type": "P1", 
        "value": "66.04"
       }, 
       {
       "value_type": "P2", 
       "value": "53.32"
-    }
-   ]}  
+      }
+    ]
+  }  
 
 ```
 
