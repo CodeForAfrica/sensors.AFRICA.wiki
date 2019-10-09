@@ -5,7 +5,7 @@ Official project homepage: [sensors.africa](https://sensors.africa)
 Archive of readings: [archive.sensors.africa](https://archive.sensors.africa)
   
 ### Map displays
-* Official map presentation: [map.aq.sensors.africa](http://map.aq.sensors.africa)
+* Official map presentation: [map.aq.sensors.africa](https://v2.map.aq.sensors.africa)
 * Card with the SDS011 sensors: WIP :construction: 
 * Map with temperature / humidity: WIP :construction: 
 
