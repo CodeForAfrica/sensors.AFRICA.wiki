@@ -139,17 +139,17 @@ We have some 'API' endpoints to access the sensor data. The data is saved once a
 * *to* = `{YYYY-mm-dd} `: filter results to date which must be provided with from. [Example](http://api.sensors.africa/v2/data/air/?city=nairobi&from=2019-01-01&to=2019-01-07)  
 * *value_type* = `{sensor value type}`:comma separated list of value types `P1`, `P2`, `temperature`, `humidity`. [Example](http://api.sensors.africa/v2/data/air/?city=nairobi&value_type=temperature) 
 
-**[WIP]** `http://api.sensors.africa/v1/filter?city=&country=&type=` - 5 minutes filtered by query:  
+`http://api.sensors.africa/v1/filter?city=&country=&type=` - 5 minutes filtered by query:  
 * *city* = `{sensor type}`: comma separated list of cities, i.e. `Nairobi`, `Lagos`
 * *country* = `{country code}`: i.e. `KE`, `TZ`, `NG`, `ZA`, `...`,
 * *type* = `{sensor type}`: comma separated list of sensor types, i.e. `SDS011`, `BME280`
 
-**[WIP]** `http://api.sensors.africa/static/v2/data.json` - average of all measurements per sensor of the last 5 minutes for all sensors  
+`http://api.sensors.africa/static/v2/data.json` - average of all measurements per sensor of the last 5 minutes for all sensors  
 
-**[WIP]**`http://api.sensors.africa/static/v2/data.1h.json` - average of all measurements per sensor of the last hour  
+`http://api.sensors.africa/static/v2/data.1h.json` - average of all measurements per sensor of the last hour  
 
-**[WIP]** `http://api.sensors.africa/static/v2/data.24h.json` - average of all measurements per sensor of the 24 hours  
+`http://api.sensors.africa/static/v2/data.24h.json` - average of all measurements per sensor of the 24 hours  
 
-**[WIP]** `http://api.sensors.africa/static/v2/data.dust.min.json` - same as data.json but dust sensors only  
+`http://api.sensors.africa/static/v2/data.dust.min.json` - same as data.json but dust sensors only  
 
-**[WIP]** `http://api.sensors.africa/static/v2/data.temp.min.json` - same as data.json but temp./humidity/air pressure sensors only  
+`http://api.sensors.africa/static/v2/data.temp.min.json ` - same as data.json but temp./humidity/air pressure sensors only  
