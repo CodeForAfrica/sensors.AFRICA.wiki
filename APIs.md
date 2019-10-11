@@ -123,6 +123,7 @@ Interactive documentation:
 ```
 
 We have some 'API' endpoints to access the sensor data. The data is saved once a minute due to performance reasons:  
+## V1
 
 `http://api.sensors.africa/v1/now/ `- all measurements of the last 5 minutes for all publicly accessible sensors  
 
@@ -134,6 +135,8 @@ We have some 'API' endpoints to access the sensor data. The data is saved once a
 * *city* = `{sensor type}`: comma separated list of cities, i.e. `Nairobi`, `Lagos`
 * *country* = `{country code}`: i.e. `KE`, `TZ`, `NG`, `ZA`, `...`,
 * *type* = `{sensor type}`: comma separated list of sensor types, i.e. `SDS011`, `BME280`
+
+##V2
 
 `http://api.sensors.africa/v2/cities` - get all supported cities  
 
