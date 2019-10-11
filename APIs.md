@@ -136,7 +136,7 @@ We have some 'API' endpoints to access the sensor data. The data is saved once a
 * *country* = `{country code}`: i.e. `KE`, `TZ`, `NG`, `ZA`, `...`,
 * *type* = `{sensor type}`: comma separated list of sensor types, i.e. `SDS011`, `BME280`
 
-##V2
+## V2
 
 `http://api.sensors.africa/v2/cities` - get all supported cities  
 
