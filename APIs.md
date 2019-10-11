@@ -128,7 +128,7 @@ We have some 'API' endpoints to access the sensor data. The data is saved once a
 
 **[WIP]** `http://api.sensors.africa/v1/data/ `- all measurements for all publicly accessible sensors in our database  
   
-**[WIP]** `http://api.sensors.africa/v1/sensor/{apiID}/` - all measurements of the last 5 minutes for one sensor  
+`http://api.sensors.africa/v1/sensor/{sensor_id}/` - all measurements of the last 5 minutes for one sensor  
 
 `http://api.sensors.africa/v2/cities` - get all supported cities  
 
@@ -139,11 +139,10 @@ We have some 'API' endpoints to access the sensor data. The data is saved once a
 * *to* = `{YYYY-mm-dd} `: filter results to date which must be provided with from. [Example](http://api.sensors.africa/v2/data/air/?city=nairobi&from=2019-01-01&to=2019-01-07)  
 * *value_type* = `{sensor value type}`:comma separated list of value types `P1`, `P2`, `temperature`, `humidity`. [Example](http://api.sensors.africa/v2/data/air/?city=nairobi&value_type=temperature) 
 
-**[WIP]** `http://api.sensors.africa/v1/filter/{query}` - 5 minutes filtered by query:  
+**[WIP]** `http://api.sensors.africa/v1/filter?city=&country=&type=` - 5 minutes filtered by query:  
+* *city* = `{sensor type}`: comma separated list of cities, i.e. `Nairobi`, `Lagos`
+* *country* = `{country code}`: i.e. `KE`, `TZ`, `NG`, `ZA`, `...`,
 * *type* = `{sensor type}`: comma separated list of sensor types, i.e. `SDS011`, `BME280`
-* *area* = `{lat, lon, distance}`: all sensors within a max. radius
-* *box* = `{lat1, lon1, lat2, lon2}`: all sensors in a 'box' with the given coordinates
-* *country* = `{country code}`: i.e. `KE`, `TZ`, `NG`, `ZA`, `...`
 
 **[WIP]** `http://api.sensors.africa/static/v2/data.json` - average of all measurements per sensor of the last 5 minutes for all sensors  
 
