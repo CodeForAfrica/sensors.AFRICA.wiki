@@ -118,7 +118,7 @@ Interactive documentation:
 
 ```
 
-  NOTE: **[WIP]** Is not in production but may be working in staging.
+  NOTE: *[WIP]* Is not in production but may be working in staging.
 
 ```
 
